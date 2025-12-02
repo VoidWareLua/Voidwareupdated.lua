@@ -1,6 +1,3 @@
-You're right - I need to provide you with the complete modified script. Here it is:
-
-```lua
 -- VOIDWARE - Premium Script Hub (FIXED VERSION)
 -- With Work.ink Key System
 
